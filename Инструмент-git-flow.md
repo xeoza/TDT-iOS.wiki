@@ -11,3 +11,6 @@ macOS: `brew install git-flow`
 В директории, которая находится под git'ом провести инициализацию git-flow в репозитории:
 `git flow init`
 
+Будет необходимо ответить на ключевые вопросы:
+
+![Screenshot 2020-05-07 at 20 20 48](https://user-images.githubusercontent.com/18666820/81325435-04a0c180-90a1-11ea-9875-891b2b8f0bc9.png)
